@@ -16,6 +16,9 @@
 #include <linux/xarray.h>
 #endif
 #include <rdma/ib_umem.h>
+#ifdef IONIC_HAVE_RDMA_ITER_H
+#include <rdma/iter.h>
+#endif
 #include <rdma/ib_verbs.h>
 #include <rdma/ib_pack.h>
 #if defined(IONIC_HAVE_RDMA_DRIVER_ID)

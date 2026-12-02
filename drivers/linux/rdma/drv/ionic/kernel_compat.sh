@@ -16,6 +16,7 @@ IONIC_HAVE_IB_HW_STAT_DESC				symbol		rdma_stat_desc					include/rdma/ib_verbs.h
 IONIC_HAVE_IB_UMEM_DMABUF_GET_PINNED	symbol		ib_umem_dmabuf_get_pinned		include/rdma/ib_umem.h
 IONIC_HAVE_REQUIRED_IB_GID				symbol		ib_get_cached_gid				include/rdma/ib_cache.h
 IONIC_HAVE_IB_UMEM_DMA_BLOCKS		symbol		ib_umem_num_dma_blocks			include/rdma/ib_umem.h
+IONIC_HAVE_RDMA_ITER_H				symbol		rdma_umem_for_each_dma_block	include/rdma/iter.h
 IONIC_HAVE_PEERMEM						symbol		ib_umem_get_peer				include/rdma/ib_umem.h
 IONIC_HAVE_IB_GET_ETH_SPEED				symbol		ib_get_eth_speed				include/rdma/ib_verbs.h
 IONIC_HAVE_RDMA_AH_ATTR_TYPE_ROCE		symbol		RDMA_AH_ATTR_TYPE_ROCE			include/rdma/ib_verbs.h
